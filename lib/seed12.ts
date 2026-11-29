@@ -196,4 +196,37 @@ export const SEED_12: CarEvent[] = [
       bookingUrl: "https://www.westwiltsclassiccarclub.co.uk/clubmeet",
     }),
   ),
+
+  // North Berwick Rotary Classic Car Tour — added 29 Nov 2026. Peter Shaw
+  // (pshawnb02@gmail.com; listed organiser contact peter.shaw02@tiscali.co.uk)
+  // replied "LIST ME" on 27 Nov 2026 20:19 to the 1 Oct 2026 outreach.
+  //
+  // Verified 29 Nov 2026 on classicshowsuk.co.uk (event id 975): 2026 tour
+  // "Sunday 26th April 2026", 09:00-18:00, start North Berwick Tesco Car
+  // Park, Tantallon Road EH39 5NF, finish The Marine Hotel, North Berwick;
+  // "The route is 130 miles long", lunch at the Tinto Hotel, Symington;
+  // "Entries will be limited to 60 cars"; "no competitive element";
+  // "Public can view cars before departure". Entry fee and charity not printed.
+  //
+  // NO 2027 DATE IS PUBLISHED YET. Dates are left on the 2026 tour so nothing
+  // invented goes live; datesTBA keeps it live labelled "2027 date TBA". When
+  // Peter sends the date, set start/end and delete datesTBA.
+  {
+    id: 1740,
+    name: "North Berwick Rotary Classic Car Tour",
+    type: "classic",
+    region: "Scotland",
+    county: "East Lothian",
+    town: "North Berwick",
+    venue: "Starts North Berwick Tesco Car Park, Tantallon Road, EH39 5NF; finishes at The Marine Hotel, North Berwick",
+    start: "2026-04-26",
+    end: "2026-04-26",
+    datesTBA: "2027 date TBA",
+    img: 248687,
+    organiser: "Rotary Club of North Berwick",
+    desc:
+      "The North Berwick Rotary Classic Car Tour is a relaxed charity drive for up to 60 classic cars, with no competitive element: it's run purely for the pleasure of driving. The 2026 tour, on a Sunday in late April, set off from North Berwick on a 130-mile scenic route west towards Biggar, with lunch at the Tinto Hotel in Symington, before finishing back at The Marine Hotel. The public are welcome to see the cars before they leave. The 2027 date hasn't been announced yet; check with the Rotary club for details.",
+    tiers: [],
+    bookingUrl: "http://northberwickrotaryclub.org/",
+  },
 ];
