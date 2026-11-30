@@ -268,4 +268,39 @@ export const SEED_12: CarEvent[] = [
     bookingUrl: "https://skiptoncarshow.co.uk/",
     datesTBA: "2027 date TBA",
   },
+
+  // Winchester's Wonderful New Year's Bus Day — added 30 Nov 2026. James
+  // Freeman (Friends of King Alfred Buses, replying from jdffreeman@hotmail.com
+  // to the outreach sent to info@kingalfredbuses.org.uk) replied 11:25:
+  // "LIST ME ... This looks like a great idea. Thank you!"
+  //
+  // Verified 30 Nov 2026 on kingalfredbuses.org.uk (homepage "NEXT EVENTS",
+  // /contact, /events):
+  // - "Friday 1st January 2027" — "Winchester's Wonderful New Year's Bus Day".
+  // - Friends of King Alfred Buses, registered charity 1175535; heritage
+  //   charity preserving Winchester's King Alfred buses. Contact page: as a
+  //   heritage charity "we do not hold an operator's licence so are not
+  //   allowed ... [to] charge fares".
+  // - Programme pre-order "£8.10, which includes the cost of postage",
+  //   delivered "early December".
+  // NOT printed, so not stated: times, start point, routes, number of buses,
+  // whether rides are free on the day (asked James).
+  {
+    id: 1742,
+    name: "Winchester's Wonderful New Year's Bus Day",
+    type: "show",
+    categories: ["classic"],
+    region: "South East",
+    county: "Hampshire",
+    town: "Winchester",
+    venue: "Winchester, Hampshire (start point and times to be confirmed by the organiser)",
+    start: "2027-01-01",
+    end: "2027-01-01",
+    img: 2272281,
+    organiser: "Friends of King Alfred Buses",
+    desc:
+      "Start the year with Winchester's Wonderful New Year's Bus Day on Friday 1 January 2027, run by the Friends of King Alfred Buses, the heritage charity that looks after Winchester's historic King Alfred bus fleet. A souvenir programme can be pre-ordered from the Friends' online shop for £8.10 including postage, delivered in early December. Times, starting point and routes for the day are still to be published, so check the Friends of King Alfred Buses website before you travel.",
+    tiers: [],
+    bookingUrl: "https://www.kingalfredbuses.org.uk/",
+  },
 ];
