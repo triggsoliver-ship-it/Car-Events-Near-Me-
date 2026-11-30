@@ -54,6 +54,7 @@ staged under locally (this tripped us up with the Aynho photos on 15 Oct 2026).
 
 | File | Event | Given by | Date | Credit as |
 | --- | --- | --- | --- | --- |
+| `king-alfred-buses-hor811-new-years-bus-day.jpg` | Winchester's Wonderful New Year's Bus Day (events/1742) — in use as `imgUrl` (his "811_loads_eager_passengers__JWake_Lisa_Li_040526.jpg", HOR 811 loading at a running day, resized to 1200x800) | James Freeman, Friends of King Alfred Buses (jdffreeman@hotmail.com) | 30 Nov 2026 | — (no credit asked for yet; asked James whether he wants one — the original filename suggests a photographer, "JWake") |
 | `senlac-2026-triumph-roadster.jpg` | Senlac St Leonards Classic Car Show, Rye (events/1723) — in use as `imgUrl` (his "2026_MZ_90.JPG", resized to 1200x799) | Colin Goldsack, Rotary Club of Senlac St Leonards (ceegeeSenlacRC@outlook.com) | 25 Nov 2026 | — ("for your use, no copyright involved") |
 | `senlac-2026-morris-police.jpg` | Senlac St Leonards Classic Car Show (events/1723) — spare (his "2026_MZ_66.JPG", 1200x806) | Colin Goldsack (as above) | 25 Nov 2026 | — |
 | `cotc-2025-crowd.jpg` | Classics on the Common, Harpenden (events/1720) — in use as `imgUrl` (his "COTC2025_c_Steve_Collins-137.jpg", resized to 1200x799) | John Murray, for the Classics on the Common Committee of Rotary in Harpenden (classicsonthecommon@btinternet.com) | 24 Nov 2026 | Steve Collins Photography ("supplied FOC to us, providing we acknowledge the copyright") |
