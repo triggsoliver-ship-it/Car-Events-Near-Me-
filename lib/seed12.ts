@@ -228,8 +228,10 @@ export const SEED_12: CarEvent[] = [
   },
 
   // Skipton Car Show — added 30 Nov 2026. Mark Dale (admin@skiptoncarshow.co.uk)
-  // replied 10:36 to that morning's outreach: "List me". No 2027 date given
-  // or published yet, so start/end hold the 2026 show and datesTBA is set.
+  // replied 10:36 to that morning's outreach: "List me". 2027 date confirmed
+  // by Mark 30 Nov 2026 12:37: "Yes, it's the first Sunday in June, so, the
+  // 6th" (Sunday 6 June 2027). Photos: "grab any photos from here -
+  // https://www.facebook.com/SkiptonCarShow/photos" (not yet added).
   //
   // Verified 30 Nov 2026 on skiptoncarshow.co.uk (home, application, FAQs,
   // rules, parking, contact):
@@ -254,19 +256,18 @@ export const SEED_12: CarEvent[] = [
     county: "North Yorkshire",
     town: "Skipton",
     venue: "Skipton High Street and Sheep Street, Skipton, North Yorkshire",
-    start: "2026-06-07",
-    end: "2026-06-07",
+    start: "2027-06-06",
+    end: "2027-06-06",
     img: 248687,
     organiser: "Skipton Car Show (Mark Dale)",
     desc:
-      "The Skipton Car Show fills Skipton High Street and Sheep Street with classic, vintage, retro, American and hot-rod cars, plus motorcycles and the occasional truck, from 10am to 4pm. First held in 2015, it's a not-for-profit day supported by Skipton BID, with local charities raising funds on the day, and it's free for visitors. Show vehicles (generally pre-2005) must be booked in advance, with a £10 booking fee to secure a place; there's no turn-up-and-show. The 2026 show was on Sunday 7 June; the 2027 date is still to be announced.",
+      "On Sunday 6 June 2027 the Skipton Car Show fills Skipton High Street and Sheep Street with classic, vintage, retro, American and hot-rod cars, plus motorcycles and the occasional truck, from 10am to 4pm. First held in 2015, it's a not-for-profit day supported by Skipton BID, with local charities raising funds on the day, and it's free for visitors. Show vehicles (generally pre-2005) must be booked in advance, with a £10 booking fee to secure a place; there's no turn-up-and-show.",
     tiers: [
       { name: "Visitor entry", price: 0 },
-      { name: "Show vehicle booking fee (2026; pre-booked only)", price: 10 },
+      { name: "Show vehicle booking fee (2026 price; pre-booked only)", price: 10 },
     ],
     free: false,
     bookingUrl: "https://skiptoncarshow.co.uk/",
-    datesTBA: "2027 date TBA",
   },
 
   // Winchester's Wonderful New Year's Bus Day — added 30 Nov 2026. James
