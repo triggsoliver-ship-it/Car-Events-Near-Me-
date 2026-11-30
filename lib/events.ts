@@ -82,7 +82,28 @@ export async function getUpcomingEvents(): Promise<CarEvent[]> {
               .in("external_id", [...TBA.keys()]);
             for (const r of (tba || []) as EventRow[]) if (!have.has(r.external_id)) rows.push(r);
           }
-          return rows.map(withTBA).sort(byDateTBA);
+          // Safety net: any bundled seed event the nightly /api/import sync
+          // hasn't written to the database yet (or failed to write) would
+          // otherwise be missing from browse, region, county, sitemap and the
+          // homepage, even though its own /events/<id> page works via the
+          // seed fallback in getEventById. Seen 30 Nov 2026: listings added
+          // to lib/seed10-12.ts from 18 Nov onwards were absent from every
+          // county page. Merge in any upcoming (or dates-TBA) seed event whose
+          // "seed-<id>" external_id isn't among the DB rows we already have.
+          // Rows edited in /admin keep their "seed-<id>" external_id, so they
+          // are never duplicated here. A seed row that /admin has set to
+          // pending or rejected is treated as present too, so it stays hidden.
+          const present = new Set(rows.map((r) => r.external_id).filter(Boolean) as string[]);
+          const { data: held } = await sb
+            .from("events")
+            .select("external_id")
+            .neq("status", "approved")
+            .like("external_id", "seed-%");
+          for (const r of (held || []) as { external_id: string | null }[]) if (r.external_id) present.add(r.external_id);
+          const missing = SEED.filter(
+            (e) => (e.datesTBA || e.end >= today()) && !present.has("seed-" + e.id),
+          );
+          return [...rows.map(withTBA), ...missing].sort(byDateTBA);
         }
       }
     } catch {
