@@ -274,17 +274,24 @@ export const SEED_12: CarEvent[] = [
   // to the outreach sent to info@kingalfredbuses.org.uk) replied 11:25:
   // "LIST ME ... This looks like a great idea. Thank you!"
   //
-  // Verified 30 Nov 2026 on kingalfredbuses.org.uk (homepage "NEXT EVENTS",
-  // /contact, /events):
-  // - "Friday 1st January 2027" — "Winchester's Wonderful New Year's Bus Day".
-  // - Friends of King Alfred Buses, registered charity 1175535; heritage
-  //   charity preserving Winchester's King Alfred buses. Contact page: as a
-  //   heritage charity "we do not hold an operator's licence so are not
-  //   allowed ... [to] charge fares".
-  // - Programme pre-order "£8.10, which includes the cost of postage",
-  //   delivered "early December".
-  // NOT printed, so not stated: times, start point, routes, number of buses,
-  // whether rides are free on the day (asked James).
+  // Day details from James by email, 30 Nov 2026 12:15:
+  // - "Buses run regularly from Winchester Broadway SO23 9BE between 0900 and
+  //   1600 - free car parking is available nearby at the Chesil Street
+  //   multi-storey car park."
+  // - "regular free rides to city destinations including Stanmore, Oliver's
+  //   Battery, Weeke, Harestock, Springvale & Winall and to surrounding
+  //   villages including Sparsholt, Crawley, Sutton Scotney, Alresford,
+  //   Cheriton, Owslebury, Twyford & Colden Common."
+  // - "an hourly free service to and from the famous Flower Pots at Cheriton."
+  // - "a half hourly free service to the Royal Logistics Corps Museum (where
+  //   there is free entry) at Worthy Down"
+  // - "Fifteen buses will be in service - the oldest dating from 1935."
+  // He also sent a photo (HOR 811 loading at a running day); to go in
+  // public/photos/ via the GitHub web UI, then set imgUrl.
+  //
+  // From kingalfredbuses.org.uk (30 Nov 2026): "Friday 1st January 2027";
+  // registered charity 1175535; programme pre-order "£8.10, which includes
+  // the cost of postage", delivered "early December".
   {
     id: 1742,
     name: "Winchester's Wonderful New Year's Bus Day",
@@ -293,14 +300,15 @@ export const SEED_12: CarEvent[] = [
     region: "South East",
     county: "Hampshire",
     town: "Winchester",
-    venue: "Winchester, Hampshire (start point and times to be confirmed by the organiser)",
+    venue: "Winchester Broadway, Winchester SO23 9BE",
     start: "2027-01-01",
     end: "2027-01-01",
     img: 2272281,
     organiser: "Friends of King Alfred Buses",
     desc:
-      "Start the year with Winchester's Wonderful New Year's Bus Day on Friday 1 January 2027, run by the Friends of King Alfred Buses, the heritage charity that looks after Winchester's historic King Alfred bus fleet. A souvenir programme can be pre-ordered from the Friends' online shop for £8.10 including postage, delivered in early December. Times, starting point and routes for the day are still to be published, so check the Friends of King Alfred Buses website before you travel.",
-    tiers: [],
+      "Start the year on a vintage bus: on Friday 1 January 2027 the Friends of King Alfred Buses put fifteen heritage buses into service from Winchester Broadway, the oldest dating from 1935, running regularly from 9am to 4pm. Every ride is free. Buses run to city destinations including Stanmore, Oliver's Battery, Weeke, Harestock, Springvale and Winnall, and out to villages including Sparsholt, Crawley, Sutton Scotney, Alresford, Cheriton, Owslebury, Twyford and Colden Common. There's an hourly free service to and from the famous Flower Pots at Cheriton, and a half-hourly free service to the Royal Logistics Corps Museum at Worthy Down, which is free to enter. Free parking is nearby at the Chesil Street multi-storey car park. A souvenir programme can be pre-ordered from the Friends' online shop for £8.10 including postage.",
+    tiers: [{ name: "Bus rides (all routes)", price: 0 }],
+    free: true,
     bookingUrl: "https://www.kingalfredbuses.org.uk/",
   },
 ];
