@@ -226,4 +226,44 @@ export const SEED_12: CarEvent[] = [
     tiers: [],
     bookingUrl: "http://northberwickrotaryclub.org/",
   },
+
+  // Skipton Car Show — added 30 Nov 2026. Mark Dale (admin@skiptoncarshow.co.uk)
+  // replied 10:36 to that morning's outreach: "List me". No 2027 date given
+  // or published yet, so start/end hold the 2026 show and datesTBA is set.
+  //
+  // Verified 30 Nov 2026 on skiptoncarshow.co.uk (home, application, FAQs,
+  // rules, parking, contact):
+  // - "7th June 2026 - Skipton High Street - Free Entry for Visitors";
+  //   footer "1st Sunday in June 10am – 4pm" (2027 date NOT stated, so not
+  //   set; asked Mark to confirm).
+  // - Rules: show on "High St and Sheep St"; vehicles in place by 9.45am.
+  // - "classic, vintage, retro, American and hot rods to motorcycles and the
+  //   occasional truck"; "Generally, we ask for PRE-2005 cars only".
+  // - "the £10 booking fee is to secure your place"; pre-booked only, "There
+  //   is NO turn up and show". "First held in 2015"; run by Mark Dale since
+  //   2023; not-for-profit, supported by Skipton BID; charities raise funds
+  //   on the day.
+  {
+    id: 1741,
+    name: "Skipton Car Show",
+    type: "show",
+    categories: ["classic"],
+    region: "Yorkshire",
+    county: "North Yorkshire",
+    town: "Skipton",
+    venue: "Skipton High Street and Sheep Street, Skipton, North Yorkshire",
+    start: "2026-06-07",
+    end: "2026-06-07",
+    img: 248687,
+    organiser: "Skipton Car Show (Mark Dale)",
+    desc:
+      "The Skipton Car Show fills Skipton High Street and Sheep Street with classic, vintage, retro, American and hot-rod cars, plus motorcycles and the occasional truck, from 10am to 4pm. First held in 2015, it's a not-for-profit day supported by Skipton BID, with local charities raising funds on the day, and it's free for visitors. Show vehicles (generally pre-2005) must be booked in advance, with a £10 booking fee to secure a place; there's no turn-up-and-show. The 2026 show was on Sunday 7 June; the 2027 date is still to be announced.",
+    tiers: [
+      { name: "Visitor entry", price: 0 },
+      { name: "Show vehicle booking fee (2026)", price: 10 },
+    ],
+    free: true,
+    bookingUrl: "https://skiptoncarshow.co.uk/",
+    datesTBA: "2027 date TBA",
+  },
 ];
