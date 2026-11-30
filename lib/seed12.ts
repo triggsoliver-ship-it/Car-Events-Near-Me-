@@ -243,6 +243,8 @@ export const SEED_12: CarEvent[] = [
   //   is NO turn up and show". "First held in 2015"; run by Mark Dale since
   //   2023; not-for-profit, supported by Skipton BID; charities raise funds
   //   on the day.
+  // free is left false on purpose: free: true renders "no booking needed",
+  // which is wrong for show vehicles. The visitor tier shows as free.
   {
     id: 1741,
     name: "Skipton Car Show",
@@ -260,9 +262,9 @@ export const SEED_12: CarEvent[] = [
       "The Skipton Car Show fills Skipton High Street and Sheep Street with classic, vintage, retro, American and hot-rod cars, plus motorcycles and the occasional truck, from 10am to 4pm. First held in 2015, it's a not-for-profit day supported by Skipton BID, with local charities raising funds on the day, and it's free for visitors. Show vehicles (generally pre-2005) must be booked in advance, with a £10 booking fee to secure a place; there's no turn-up-and-show. The 2026 show was on Sunday 7 June; the 2027 date is still to be announced.",
     tiers: [
       { name: "Visitor entry", price: 0 },
-      { name: "Show vehicle booking fee (2026)", price: 10 },
+      { name: "Show vehicle booking fee (2026; pre-booked only)", price: 10 },
     ],
-    free: true,
+    free: false,
     bookingUrl: "https://skiptoncarshow.co.uk/",
     datesTBA: "2027 date TBA",
   },
