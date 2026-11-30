@@ -286,8 +286,10 @@ export const SEED_12: CarEvent[] = [
   // - "a half hourly free service to the Royal Logistics Corps Museum (where
   //   there is free entry) at Worthy Down"
   // - "Fifteen buses will be in service - the oldest dating from 1935."
-  // He also sent a photo (HOR 811 loading at a running day); to go in
-  // public/photos/ via the GitHub web UI, then set imgUrl.
+  // Photo: given by James with the same email (HOR 811 loading at a running
+  // day), resized to 1200x800 and uploaded by Oli to
+  // public/photos/king-alfred-buses-hor811-new-years-bus-day.jpg. No credit
+  // asked for yet (asked James whether he wants one).
   //
   // From kingalfredbuses.org.uk (30 Nov 2026): "Friday 1st January 2027";
   // registered charity 1175535; programme pre-order "£8.10, which includes
@@ -304,6 +306,7 @@ export const SEED_12: CarEvent[] = [
     start: "2027-01-01",
     end: "2027-01-01",
     img: 2272281,
+    imgUrl: "https://careventsnearme.uk/photos/king-alfred-buses-hor811-new-years-bus-day.jpg",
     organiser: "Friends of King Alfred Buses",
     desc:
       "Start the year on a vintage bus: on Friday 1 January 2027 the Friends of King Alfred Buses put fifteen heritage buses into service from Winchester Broadway, the oldest dating from 1935, running regularly from 9am to 4pm. Every ride is free. Buses run to city destinations including Stanmore, Oliver's Battery, Weeke, Harestock, Springvale and Winnall, and out to villages including Sparsholt, Crawley, Sutton Scotney, Alresford, Cheriton, Owslebury, Twyford and Colden Common. There's an hourly free service to and from the famous Flower Pots at Cheriton, and a half-hourly free service to the Royal Logistics Corps Museum at Worthy Down, which is free to enter. Free parking is nearby at the Chesil Street multi-storey car park. A souvenir programme can be pre-ordered from the Friends' online shop for £8.10 including postage.",
