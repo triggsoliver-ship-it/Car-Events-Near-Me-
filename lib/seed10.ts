@@ -359,6 +359,10 @@ export const SEED_10: CarEvent[] = [
   //   anywhere; the 2023 listing called it "a FREE family fun day out" but
   //   that isn't confirmed for 2027, so the description doesn't claim it.
   // - Times and fees are 2026's; flagged 2027 TBC until Jeff confirms.
+  // - 1 Dec 2026 15:18: Jeff Soulsby (organiser) confirmed for 2027: "times:
+  //   11am to 3pm"; "vehicle entry: £12 online, £15 on the day"; "visitors
+  //   can come for free"; "prizes for top 3 cars"; "charity and food stalls".
+  //   Desc, tiers updated; TBC flags removed.
   {
     id: 1721,
     name: "Swanage Carnival Classic Motor Show",
@@ -373,10 +377,11 @@ export const SEED_10: CarEvent[] = [
     img: 2272281,
     organiser: "Swanage Carnival",
     desc:
-      "Swanage Carnival's Classic Motor Show returns to the Main Beach Car Park on Sunday 25 April 2027, the curtain raiser for the town's carnival summer. Running since 1996 and now organised by the Swanage Carnival team, it drew around 140 entrants in 2026, mostly vehicles from before 2000: classic cars, motorcycles and even bicycles, with owners on hand to talk about their history and restoration. Money raised goes to local good causes. Vehicle owners enter through the carnival's online form. Based on the 2026 details (2027 to be confirmed), the show runs 11am-3pm and vehicle entry is £10 online or £12 on the day.",
+      "Swanage Carnival's Classic Motor Show returns to the Main Beach Car Park on Sunday 25 April 2027, the curtain raiser for the town's carnival summer. Running since 1996 and now organised by the Swanage Carnival team, it drew around 140 entrants in 2026, mostly vehicles from before 2000: classic cars, motorcycles and even bicycles, with owners on hand to talk about their history and restoration. Money raised goes to local good causes. The show runs 11am-3pm, with prizes for the top 3 cars and charity and food stalls. Visitors come free. Vehicle owners enter through the carnival's online form: £12 online or £15 on the day.",
     tiers: [
-      { name: "Vehicle entry, online (2026 price; 2027 not yet confirmed)", price: 10 },
-      { name: "Vehicle entry, on the day (2026 price; 2027 not yet confirmed)", price: 12 },
+      { name: "Visitors", price: 0 },
+      { name: "Vehicle entry, online", price: 12 },
+      { name: "Vehicle entry, on the day", price: 15 },
     ],
     free: false,
     bookingUrl: "https://swanagecarnival.com/car-show/",
