@@ -63,6 +63,9 @@ export const SEED_11: CarEvent[] = [
   //   involved"), resized to 1200px wide and uploaded as
   //   public/photos/senlac-2026-triumph-roadster.jpg (listing image) and
   //   senlac-2026-morris-police.jpg (spare). No credit asked for.
+  // - 1 Dec 2026 12:28: Colin asked to change the entries email from
+  //   senlacstleonardscarshow@gmail.com to sstlcarshow@gmail.com ("the entry
+  //   looks great"). Updated in desc.
   {
     id: 1723,
     name: "Senlac St Leonards Classic Car Show",
@@ -78,7 +81,7 @@ export const SEED_11: CarEvent[] = [
     imgUrl: "https://careventsnearme.uk/photos/senlac-2026-triumph-roadster.jpg",
     organiser: "Rotary Club of Senlac St Leonards",
     desc:
-      "The Rotary Club of Senlac St Leonards' Classic Car Show returns on Father's Day, Sunday 20 June 2027. In 2026 it filled Rye Rugby Club with more than 200 cars and over 30 craft and charity stalls, plus local entertainment, children's rides and a bar. For 2027 the club is also welcoming vintage and classic commercial vehicles, military vehicles and motorcycles alongside the cars. Profits go to local good causes and the club's own charity, The Yellowmen. Car and stall entries go through senlacstleonardsrotary.org or senlacstleonardscarshow@gmail.com. Based on the 2026 details (2027 to be confirmed), the show ran 10am-5pm at Rye Rugby Club, and adult entry was £5 at the gate, with programmes, parking and accompanied under-16s free.",
+      "The Rotary Club of Senlac St Leonards' Classic Car Show returns on Father's Day, Sunday 20 June 2027. In 2026 it filled Rye Rugby Club with more than 200 cars and over 30 craft and charity stalls, plus local entertainment, children's rides and a bar. For 2027 the club is also welcoming vintage and classic commercial vehicles, military vehicles and motorcycles alongside the cars. Profits go to local good causes and the club's own charity, The Yellowmen. Car and stall entries go through senlacstleonardsrotary.org or sstlcarshow@gmail.com. Based on the 2026 details (2027 to be confirmed), the show ran 10am-5pm at Rye Rugby Club, and adult entry was £5 at the gate, with programmes, parking and accompanied under-16s free.",
     tiers: [
       { name: "Adult, at the gate (2026 price; 2027 not yet confirmed)", price: 5 },
       { name: "Accompanied under 16", price: 0 },
