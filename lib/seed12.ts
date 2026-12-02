@@ -315,4 +315,46 @@ export const SEED_12: CarEvent[] = [
     free: true,
     bookingUrl: "https://www.kingalfredbuses.org.uk/",
   },
+
+  // Monmouthshire Vintage & Classic Car Show — added 2 Dec 2026. Adrian Martin
+  // (moncarshow@hotmail.com) replied 08:47 to the 2 Dec follow-up of the
+  // 25 Nov outreach: "LIST ME".
+  //
+  // Verified 2 Dec 2026 on visitmonmouthshire.com (event p2589221):
+  // - "Monmouthshire Freemasons" / "11th Annual Classic & Vintage Vehicle Show"
+  // - "Saturday 20th June 2026"; "Gates Open at 10AM" (no closing time printed)
+  // - "The Hogs Head, Llantilio Crossenny, Abergavenny, Monmouthshire, NP7 8TA"
+  // - "Adults £5 - All Proceeds To Charity"; "Free entry for exhibitors"
+  // - "300+ Vehicles, Cars, Motorbikes, Trucks, Military Vehicles, Trade
+  //   stalls, Family Fun, Craft Stalls"; "Licensed Bar", "Ice Cream van",
+  //   "Local Crafts and Autojumble", "On-site caterers serving freshly cooked
+  //   Rolls, Burgers and Hot Dogs"
+  // - Enquiries: Adrian Martin, moncarshow@hotmail.com; website moncarshow.com
+  //
+  // NO 2027 DATE IS PUBLISHED YET. Dates are left on the 2026 show so nothing
+  // invented goes live; datesTBA keeps it live in browse/search. When Adrian
+  // sends the 2027 date, set start/end and delete datesTBA.
+  {
+    id: 1743,
+    name: "Monmouthshire Vintage & Classic Car Show",
+    type: "show",
+    categories: ["classic"],
+    region: "Wales",
+    county: "Monmouthshire",
+    town: "Llantilio Crossenny",
+    venue: "The Hogs Head, Llantilio Crossenny, Abergavenny, Monmouthshire, NP7 8TA",
+    start: "2026-06-20",
+    end: "2026-06-20",
+    datesTBA: "2027 date TBA",
+    img: 2272281,
+    organiser: "Monmouthshire Freemasons",
+    desc:
+      "The Monmouthshire Freemasons' annual Vintage & Classic Car Show brings 300+ vehicles to The Hogs Head, Llantilio Crossenny, near Abergavenny: cars, motorbikes, trucks and military vehicles, plus trade and craft stalls, an autojumble and family fun. The 2026 show on Saturday 20 June was the 11th, with gates open from 10am. There's a licensed bar, an ice cream van, a sweet stall and on-site caterers serving freshly cooked rolls, burgers and hot dogs. Adult entry was £5 in 2026, with all proceeds to charity, and exhibitors get in free. The 2027 date is still to be announced. For enquiries, contact Adrian Martin at moncarshow@hotmail.com.",
+    tiers: [
+      { name: "Adult (2026 price; 2027 not yet confirmed)", price: 5 },
+      { name: "Exhibitors", price: 0 },
+    ],
+    free: false,
+    bookingUrl: "https://moncarshow.com/",
+  },
 ];
