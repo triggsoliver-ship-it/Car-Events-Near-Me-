@@ -357,4 +357,53 @@ export const SEED_12: CarEvent[] = [
     free: false,
     bookingUrl: "https://moncarshow.com/",
   },
+
+  // Dubs in the Orchard VW Festival 2027 — added 2 Dec 2026. Sarah (Scrumpy
+  // Dubbers VW Club, scrumpydubbers@yahoo.co.uk) replied 13:47 to that
+  // morning's outreach: "Yes please list us thank you! We only have day
+  // tickets now available or a couple glamping pods. Day tickets also
+  // available on the gates."
+  //
+  // Verified 2 Dec 2026 on scrumpydubbers.org.uk (home, /dubs-in-the-orchard/)
+  // and wegottickets.com/f/24058:
+  // - Club pages: "23rd to 25th April 2027" (WeGotTickets runs the listing
+  //   "Thursday 22nd April, 2027 to Sunday 25th April, 2027"); club dates used.
+  // - "North Down Orchard, Haselbury, Crewkerne, TA18 7PL"; "the fourteenth
+  //   festival hosted by the Scrumpy Dubbers VW Club, and the second on this
+  //   wonderful Somerset Cider Farm"; club founded 2010.
+  // - Sat 24th: "Dog Show, Children's games, Petting Zoo and music from noon
+  //   until late"; Sun 25th: "show and shine, music and children's
+  //   entertainment"; "quality trade stands"; camping in vans and tents plus
+  //   glamping (bell tents, shepherd's hut); "we can now host 200 vans".
+  // - Charity: "Somerset and Dorset Air Ambulance".
+  // - Day tickets (face value, + booking fee online): Sat adult £6.50
+  //   (9.30am-11.30pm), Sun adult £6.50 (9.30am-3.30pm), child 5-15 £2, under
+  //   5 free; "for our day visitors booking online is cheaper than paying on
+  //   the gate" (gate price not printed). Pitch + adult weekend ticket shows
+  //   "No tickets available" (waiting list), matching Sarah's reply.
+  // - No vehicle restriction printed, so none stated.
+  {
+    id: 1744,
+    name: "Dubs in the Orchard VW Festival",
+    type: "show",
+    categories: ["modified"],
+    region: "South West",
+    county: "Somerset",
+    town: "Crewkerne",
+    venue: "North Down Orchard, Haselbury, Crewkerne, Somerset TA18 7PL",
+    start: "2027-04-23",
+    end: "2027-04-25",
+    img: 2272281,
+    organiser: "Scrumpy Dubbers VW Club",
+    desc:
+      "The Scrumpy Dubbers VW Club's fourteenth Dubs in the Orchard festival returns to North Down Orchard, a cider farm near Crewkerne, from 23 to 25 April 2027. Saturday brings a dog show, children's games, a petting zoo and music from noon until late; Sunday is the show and shine, with more music and children's entertainment, plus quality trade stands all weekend. Camping pitches have sold out (there's a waiting list), but a few glamping options and day tickets are still available: Saturday and Sunday adult day tickets are £6.50 online (plus booking fee), children 5-15 £2 and under-5s free, and day tickets are also sold on the gate, though booking online is cheaper. This year's charity is the Somerset and Dorset Air Ambulance.",
+    tiers: [
+      { name: "Saturday day ticket, adult (9.30am-11.30pm; online, plus booking fee)", price: 6.5 },
+      { name: "Sunday day ticket, adult (9.30am-3.30pm; online, plus booking fee)", price: 6.5 },
+      { name: "Day ticket, child 5-15", price: 2 },
+      { name: "Under 5", price: 0 },
+    ],
+    free: false,
+    bookingUrl: "https://wegottickets.com/f/24058",
+  },
 ];
