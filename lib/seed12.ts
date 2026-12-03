@@ -406,4 +406,40 @@ export const SEED_12: CarEvent[] = [
     free: false,
     bookingUrl: "https://wegottickets.com/f/24058",
   },
+
+  // Verwood Rustic Fayre Classic Vehicle Show — added 3 Dec 2026. Paul
+  // Buttolph (Community Team Lead, Rotary Club of Verwood,
+  // community@verwoodrotary.org.uk) replied "This sounds great. LIST ME"
+  // 2 Dec 2026 23:00 to the 1 Dec outreach.
+  //
+  // Verified 3 Dec 2026 on verwoodrotary.org.uk (home + /verwood-rustic-fayre-2026/):
+  // - "Join us at Potterne Park on August Bank Holiday Monday"; 2026 date
+  //   Mon 31 Aug 2026 (TR Register Wessex listing; Aug BH Monday). No 2027
+  //   date printed, so datesTBA. No postcode printed.
+  // - Classic vehicles: "Vote for your favourite to win 'Best in Show'!";
+  //   "start your engines"; arena "2.45PM Classic vehicles engine run and
+  //   'Best in Show'". Classic Cars contact community@verwoodrotary.org.uk.
+  // - Also: BMX stunt show, live music, duck races, dog show, magic show,
+  //   beer tent, free games area. Arena from 12 noon.
+  // - "£12,500 raised at the Rustic Fayre" (home page news, 1 Oct 2026).
+  // - No admission prices or ticket link printed, so tiers empty.
+  {
+    id: 1745,
+    name: "Verwood Rustic Fayre Classic Vehicle Show",
+    type: "show",
+    categories: ["classic"],
+    region: "South West",
+    county: "Dorset",
+    town: "Verwood",
+    venue: "Potterne Park, Verwood, Dorset",
+    start: "2026-08-31",
+    end: "2026-08-31",
+    datesTBA: "2027 date TBA",
+    img: 2272281,
+    organiser: "Rotary Club of Verwood",
+    desc:
+      "The Rotary Club of Verwood's Rustic Fayre fills Potterne Park on August Bank Holiday Monday, and its classic vehicle display is one of the highlights: visitors vote for their favourite to win Best in Show, and a selection of vehicles take part in the 'start your engines' engine run in the arena in the afternoon. Around it there's a BMX stunt show, live music, duck races, a dog show, a magic show, a beer tent and a free games area, with the arena programme starting at noon. The 2026 fayre raised £12,500. The 2027 date is still to be announced. Classic vehicle enquiries: community@verwoodrotary.org.uk.",
+    tiers: [],
+    bookingUrl: "https://verwoodrotary.org.uk/verwood-rustic-fayre-2026/",
+  },
 ];
