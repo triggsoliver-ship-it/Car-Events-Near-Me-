@@ -54,6 +54,10 @@ staged under locally (this tripped us up with the Aynho photos on 15 Oct 2026).
 
 | File | Event | Given by | Date | Credit as |
 | --- | --- | --- | --- | --- |
+| `swanage-carnival-2026-ford-model-a.jpg` | Swanage Carnival Classic Motor Show (events/1721) — in use as `imgUrl` (his "Carnival_Car_Show_2026-8247.jpg", Ford Model A roadster, resized to 1200x798) | Kevin Langdon, Vice Chair, Swanage Carnival (vicechair@swanagecarnival.com), forwarded by organiser Jeff Soulsby (jjsoulsby@gmail.com) | 3 Dec 2026 | — (no credit asked for yet; asked whether they want one) |
+| `swanage-carnival-2026-bentley.jpg` | Swanage Carnival Classic Motor Show (events/1721) — spare (his "Carnival_Car_Show_2026-8181.jpg", 1200x798) | Kevin Langdon (as above) | 3 Dec 2026 | — |
+| `swanage-carnival-2026-land-rovers.jpg` | Swanage Carnival Classic Motor Show (events/1721) — spare (his "Carnival_Car_Show_2026-8193.jpg", 1200x798) | Kevin Langdon (as above) | 3 Dec 2026 | — |
+| `swanage-carnival-2026-capri-and-bmws.jpg` | Swanage Carnival Classic Motor Show (events/1721) — spare (his "Carnival_Car_Show_2026-8173_1.jpg", 1200x798) | Kevin Langdon (as above) | 3 Dec 2026 | — |
 | `king-alfred-buses-hor811-new-years-bus-day.jpg` | Winchester's Wonderful New Year's Bus Day (events/1742) — in use as `imgUrl` (his "811_loads_eager_passengers__JWake_Lisa_Li_040526.jpg", HOR 811 loading at a running day, resized to 1200x800) | James Freeman, Friends of King Alfred Buses (jdffreeman@hotmail.com) | 30 Nov 2026 | — (no credit asked for yet; asked James whether he wants one — the original filename suggests a photographer, "JWake") |
 | `senlac-2026-triumph-roadster.jpg` | Senlac St Leonards Classic Car Show, Rye (events/1723) — in use as `imgUrl` (his "2026_MZ_90.JPG", resized to 1200x799) | Colin Goldsack, Rotary Club of Senlac St Leonards (ceegeeSenlacRC@outlook.com) | 25 Nov 2026 | — ("for your use, no copyright involved") |
 | `senlac-2026-morris-police.jpg` | Senlac St Leonards Classic Car Show (events/1723) — spare (his "2026_MZ_66.JPG", 1200x806) | Colin Goldsack (as above) | 25 Nov 2026 | — |
