@@ -515,4 +515,43 @@ export const SEED_12: CarEvent[] = [
     free: false,
     bookingUrl: "https://www.britishmotormuseum.co.uk/whats-on/the-ultimate-german-car-meet",
   },
+
+  // MOC Microcar Rally 2027 — added 3 Dec 2026. Dennis Shaw (rally organiser,
+  // Messerschmitt Owners' Club, denshaw51@gmail.com) replied "List Me" 3 Dec
+  // 2026 16:01 to the 2 Dec outreach.
+  //
+  // Verified 3 Dec 2026 on messerschmitt.co.uk/events (last updated 18 Oct
+  // 2026): "29th July – 1st August 2027 The Messerschmitt Owners' Club
+  // Microcar Rally – all microcars welcome!"; "Bramblewood Caravan Park /
+  // Whitchurch / Shropshire / SY13 4BU"; "Itinerary to be announced in due
+  // course". No 2027 prices or form yet.
+  // 2026 booking form (Maryport rally): "Rally entry fee Per Car / Family
+  // £18"; "Camping (pitch only) ... £14 a night"; "Electric Hookup, £4 a
+  // night"; book by returning the form to Dennis Shaw by email or post; road
+  // runs, a club concours and a Sunday show day with auction and prize
+  // giving. Shown as 2026 prices; public/day-visitor access not stated, so
+  // not claimed.
+  {
+    id: 1748,
+    name: "MOC Microcar Rally 2027",
+    type: "meet",
+    categories: ["classic"],
+    region: "West Midlands",
+    county: "Shropshire",
+    town: "Whitchurch",
+    venue: "Bramblewood Caravan Park, Whitchurch, Shropshire SY13 4BU",
+    start: "2027-07-29",
+    end: "2027-08-01",
+    img: 248687,
+    organiser: "Messerschmitt Owners' Club",
+    desc:
+      "The Messerschmitt Owners' Club Microcar Rally comes to Bramblewood Caravan Park near Whitchurch, Shropshire, from Thursday 29 July to Sunday 1 August 2027, and all microcars are welcome, not just Messerschmitts. It's a camping weekend for microcar owners: the 2026 rally had road runs out into the countryside, a club concours and a traditional Sunday show day with an auction and prize giving. The 2027 itinerary is still to be announced. In 2026 rally entry was £18 per car or family, with camping at £14 a night (pitch only) plus £4 a night for electric hook-up. Bookings are made on the club's rally booking form, returned to organiser Dennis Shaw (denshaw51@gmail.com).",
+    tiers: [
+      { name: "Rally entry, per car or family (2026 price; 2027 not yet confirmed)", price: 18 },
+      { name: "Camping, pitch only, per night (2026 price)", price: 14 },
+      { name: "Electric hook-up, per night (2026 price)", price: 4 },
+    ],
+    free: false,
+    bookingUrl: "https://messerschmitt.co.uk/events/",
+  },
 ];
