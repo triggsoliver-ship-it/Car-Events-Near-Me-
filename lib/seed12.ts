@@ -458,7 +458,8 @@ export const SEED_12: CarEvent[] = [
   // - "Tickets give admission to the meet, Museum and Collections Centre."
   // - "MINIs on the Hill" display returning for its second year (up to 120
   //   MINIs). Annual Passes and promotional vouchers not valid.
-  // - Tickets: britishmotormuseum.ticketsolve.com (show 1173695920).
+  // - Booking: the Museum's event page (its Book Now buttons). The Ticketsolve
+  //   event link on that page didn't open for Oli on 3 Dec 2026, so not used.
   {
     id: 1746,
     name: "Ultimate BMW Meet",
@@ -480,7 +481,7 @@ export const SEED_12: CarEvent[] = [
       { name: "Show car exhibitor, per adult (approved cars only)", price: 22.5 },
     ],
     free: false,
-    bookingUrl: "https://britishmotormuseum.ticketsolve.com/ticketbooth/shows/1173695920/events/428927283",
+    bookingUrl: "https://www.britishmotormuseum.co.uk/whats-on/ultimate-bmw-meet",
   },
   // Ultimate German Car Meet — verified 3 Dec 2026 on
   // britishmotormuseum.co.uk/whats-on/the-ultimate-german-car-meet (still the
