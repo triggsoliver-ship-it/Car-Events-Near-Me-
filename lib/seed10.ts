@@ -363,6 +363,10 @@ export const SEED_10: CarEvent[] = [
   //   11am to 3pm"; "vehicle entry: £12 online, £15 on the day"; "visitors
   //   can come for free"; "prizes for top 3 cars"; "charity and food stalls".
   //   Desc, tiers updated; TBC flags removed.
+  // - 3 Dec 2026: photos from Kevin Langdon (Vice Chair, Swanage Carnival),
+  //   forwarded by Jeff Soulsby ("Some photos for you"), 2026 show. Resized to
+  //   1200x798 in public/photos/swanage-carnival-2026-*.jpg; the Ford Model A
+  //   is the listing image, the rest are spares. No credit asked for yet.
   {
     id: 1721,
     name: "Swanage Carnival Classic Motor Show",
@@ -375,6 +379,7 @@ export const SEED_10: CarEvent[] = [
     start: "2027-04-25",
     end: "2027-04-25",
     img: 2272281,
+    imgUrl: "https://careventsnearme.uk/photos/swanage-carnival-2026-ford-model-a.jpg",
     organiser: "Swanage Carnival",
     desc:
       "Swanage Carnival's Classic Motor Show returns to the Main Beach Car Park on Sunday 25 April 2027, the curtain raiser for the town's carnival summer. Running since 1996 and now organised by the Swanage Carnival team, it drew around 140 entrants in 2026, mostly vehicles from before 2000: classic cars, motorcycles and even bicycles, with owners on hand to talk about their history and restoration. Money raised goes to local good causes. The show runs 11am-3pm, with prizes for the top 3 cars and charity and food stalls. Visitors come free. Vehicle owners enter through the carnival's online form: £12 online or £15 on the day.",
