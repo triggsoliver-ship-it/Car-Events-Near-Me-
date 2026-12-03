@@ -442,4 +442,76 @@ export const SEED_12: CarEvent[] = [
     tiers: [],
     bookingUrl: "https://verwoodrotary.org.uk/verwood-rustic-fayre-2026/",
   },
+
+  // Ultimate BMW Meet 2027 + Ultimate German Car Meet — added 3 Dec 2026.
+  // Oli spoke to Parmi Singh (Ultimate Meets, info@ultimatemeets.co.uk) by
+  // phone 3 Dec 2026: he wants both shows listed (BMW in April, German in
+  // August, both at the British Motor Museum, Gaydon). Photos requested.
+  //
+  // Verified 3 Dec 2026 on britishmotormuseum.co.uk/whats-on/ultimate-bmw-meet:
+  // - "25 April 2027"; 10am-3pm Sunday 25 April; exhibitor gates 7.30am,
+  //   display vehicles in place by 9.30am.
+  // - Advance "£22.50 per adult, £9 per child, £19 per concession";
+  //   "Vehicle Exhibitor tickets cost just £22.50 per adult".
+  // - Exhibitors "must contact the organisers directly, to apply and be
+  //   approved, before receiving a promotional code".
+  // - "Tickets give admission to the meet, Museum and Collections Centre."
+  // - "MINIs on the Hill" display returning for its second year (up to 120
+  //   MINIs). Annual Passes and promotional vouchers not valid.
+  // - Tickets: britishmotormuseum.ticketsolve.com (show 1173695920).
+  {
+    id: 1746,
+    name: "Ultimate BMW Meet",
+    type: "show",
+    region: "West Midlands",
+    county: "Warwickshire",
+    town: "Gaydon",
+    venue: "British Motor Museum, Gaydon, Warwickshire",
+    start: "2027-04-25",
+    end: "2027-04-25",
+    img: 17075732,
+    organiser: "Ultimate Meets",
+    desc:
+      "The Ultimate BMW Meet returns to the British Motor Museum at Gaydon on Sunday 25 April 2027, from 10am to 3pm: a huge gathering of BMWs and MINIs, with the MINIs on the Hill display back for its second year. Your ticket also gets you into the Museum and the Collections Centre. Advance tickets are £22.50 for adults, £9 for children and £19 for concessions. Want to show your car? Apply to Ultimate Meets first (info@ultimatemeets.co.uk); approved cars get a code to buy an exhibitor ticket (£22.50 per adult), with exhibitor gates opening at 7.30am and display cars in place by 9.30am. Annual Passes and promotional vouchers aren't valid for this event.",
+    tiers: [
+      { name: "Adult (advance)", price: 22.5 },
+      { name: "Child (advance)", price: 9 },
+      { name: "Concession (advance)", price: 19 },
+      { name: "Show car exhibitor, per adult (approved cars only)", price: 22.5 },
+    ],
+    free: false,
+    bookingUrl: "https://britishmotormuseum.ticketsolve.com/ticketbooth/shows/1173695920/events/428927283",
+  },
+  // Ultimate German Car Meet — verified 3 Dec 2026 on
+  // britishmotormuseum.co.uk/whats-on/the-ultimate-german-car-meet (still the
+  // 2026 event): "9 AUG 2026", 9.30am-3pm; exhibitor gates 8am, display
+  // vehicles in place by 9.30am; "£18 per adult, £9 per child, £16 per
+  // concession"; exhibitor tickets "£18 per adult"; "as long as your car was
+  // made by a German manufacturer"; exhibitors apply to the event partner
+  // first. NO 2027 DATE YET: dates stay on the 2026 meet with datesTBA; when
+  // Parmi sends the date, set start/end, update prices and delete datesTBA.
+  {
+    id: 1747,
+    name: "The Ultimate German Car Meet",
+    type: "show",
+    region: "West Midlands",
+    county: "Warwickshire",
+    town: "Gaydon",
+    venue: "British Motor Museum, Gaydon, Warwickshire",
+    start: "2026-08-09",
+    end: "2026-08-09",
+    datesTBA: "2027 date TBA (August)",
+    img: 17075732,
+    organiser: "Ultimate Meets",
+    desc:
+      "The Ultimate German Car Meet brings German cars of every make to the British Motor Museum at Gaydon each August: if it was made by a German manufacturer, it's welcome. The 2026 meet ran from 9.30am to 3pm, and tickets include the Museum and the Collections Centre. In 2026 advance tickets were £18 for adults, £9 for children and £16 for concessions. To show your car, apply to Ultimate Meets first (info@ultimatemeets.co.uk); exhibitor places are strictly limited, and approved cars book an exhibitor ticket (£18 per adult in 2026). The 2027 date is still to be announced.",
+    tiers: [
+      { name: "Adult (advance, 2026 price; 2027 not yet confirmed)", price: 18 },
+      { name: "Child (advance, 2026 price)", price: 9 },
+      { name: "Concession (advance, 2026 price)", price: 16 },
+      { name: "Show car exhibitor, per adult (approved cars only, 2026 price)", price: 18 },
+    ],
+    free: false,
+    bookingUrl: "https://www.britishmotormuseum.co.uk/whats-on/the-ultimate-german-car-meet",
+  },
 ];
