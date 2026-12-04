@@ -59,6 +59,8 @@ export const SEED_12: CarEvent[] = [
     start: "2027-06-19",
     end: "2027-06-19",
     img: 17075732,
+    // Show image sent by Jay Jones (Daily Driven Events) 4 Dec 2026: "No credit needed."
+    imgUrl: "https://careventsnearme.uk/photos/sandown-motor-show-logo.jpg",
     organiser: "Daily Driven Events",
     desc:
       "Daily Driven Events' flagship Sandown Motor Show takes over Sandown Park in Esher on Saturday 19 June 2027, with hundreds of cars, bikes, trucks and customs on display. Got a car, bike or truck worth showing? Displaying is free and includes entry for you and a guest. Adult tickets are cheapest booked early: £20 until 31 December 2026, then £24 from 1 January, with gate tickets at £28.",
