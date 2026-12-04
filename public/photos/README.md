@@ -54,6 +54,7 @@ staged under locally (this tripped us up with the Aynho photos on 15 Oct 2026).
 
 | File | Event | Given by | Date | Credit as |
 | --- | --- | --- | --- | --- |
+| `sandown-motor-show-logo.jpg` | The Sandown Motor Show (events/1728) — in use as `imgUrl` (their show logo image, "sandown-motor-show-listing-image.jpg", resized to 1200x771; new show, so no event photos yet) | Jay Jones, Daily Driven Events (info@dailydrivenevents.com) | 4 Dec 2026 | — ("No credit needed.") |
 | `swanage-carnival-2026-ford-model-a.jpg` | Swanage Carnival Classic Motor Show (events/1721) — in use as `imgUrl` (his "Carnival_Car_Show_2026-8247.jpg", Ford Model A roadster, resized to 1200x798) | Kevin Langdon, Vice Chair, Swanage Carnival (vicechair@swanagecarnival.com), forwarded by organiser Jeff Soulsby (jjsoulsby@gmail.com) | 3 Dec 2026 | — (no credit asked for yet; asked whether they want one) |
 | `swanage-carnival-2026-bentley.jpg` | Swanage Carnival Classic Motor Show (events/1721) — spare (his "Carnival_Car_Show_2026-8181.jpg", 1200x798) | Kevin Langdon (as above) | 3 Dec 2026 | — |
 | `swanage-carnival-2026-land-rovers.jpg` | Swanage Carnival Classic Motor Show (events/1721) — spare (his "Carnival_Car_Show_2026-8193.jpg", 1200x798) | Kevin Langdon (as above) | 3 Dec 2026 | — |
