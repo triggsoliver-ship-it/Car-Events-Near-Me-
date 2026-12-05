@@ -425,6 +425,14 @@ export const SEED_12: CarEvent[] = [
   //   beer tent, free games area. Arena from 12 noon.
   // - "£12,500 raised at the Rustic Fayre" (home page news, 1 Oct 2026).
   // - No admission prices or ticket link printed, so tiers empty.
+  //
+  // Updated 5 Dec 2026 from Paul Buttolph's email (4 Dec 2026 17:59):
+  // - "the 2027 Rustic Fayre will be held on Monday 30th August" (datesTBA removed).
+  // - "Car bookings are done through Wessex TR Register. There will be a link
+  //   on our website, once we go live." Car tickets include entry for 2
+  //   people and a programme (no price given yet).
+  // - The engine run "is conducted in situ rather than in the arena".
+  // - Arena events not confirmed; the BMX stunt show may be replaced.
   {
     id: 1745,
     name: "Verwood Rustic Fayre Classic Vehicle Show",
@@ -434,13 +442,12 @@ export const SEED_12: CarEvent[] = [
     county: "Dorset",
     town: "Verwood",
     venue: "Potterne Park, Verwood, Dorset",
-    start: "2026-08-31",
-    end: "2026-08-31",
-    datesTBA: "2027 date TBA",
+    start: "2027-08-30",
+    end: "2027-08-30",
     img: 2272281,
     organiser: "Rotary Club of Verwood",
     desc:
-      "The Rotary Club of Verwood's Rustic Fayre fills Potterne Park on August Bank Holiday Monday, and its classic vehicle display is one of the highlights: visitors vote for their favourite to win Best in Show, and a selection of vehicles take part in the 'start your engines' engine run in the arena in the afternoon. Around it there's a BMX stunt show, live music, duck races, a dog show, a magic show, a beer tent and a free games area, with the arena programme starting at noon. The 2026 fayre raised £12,500. The 2027 date is still to be announced. Classic vehicle enquiries: community@verwoodrotary.org.uk.",
+      "The Rotary Club of Verwood's Rustic Fayre fills Potterne Park on August Bank Holiday Monday, 30 August 2027, and its classic vehicle display is one of the highlights: visitors vote for their favourite to win Best in Show, and in the afternoon the vehicles take part in a 'start your engines' engine run, right where they are parked. Around it there's live music, duck races, a dog show, a magic show, a beer tent, a free games area and an arena programme from noon (the 2027 arena line-up is still being confirmed). The 2026 fayre raised £12,500. Car bookings are handled by the Wessex TR Register, with a booking link on the Rotary Club's website once it goes live; a car ticket includes entry for two people and a programme. Classic vehicle enquiries: community@verwoodrotary.org.uk.",
     tiers: [],
     bookingUrl: "https://verwoodrotary.org.uk/verwood-rustic-fayre-2026/",
   },
@@ -555,5 +562,43 @@ export const SEED_12: CarEvent[] = [
     ],
     free: false,
     bookingUrl: "https://messerschmitt.co.uk/events/",
+  },
+
+  // Eastbourne Classic Bus Running Day — added 5 Dec 2026. Steven Wood
+  // (steven.wood@clara.co.uk) replied 4 Dec 2026 15:25 to the 3 Dec outreach:
+  // "Happy for the event to be listed", attaching the 2027 flyer
+  // (Eastbourne_Poster_2027.docx). Everything below is from that flyer:
+  // - "Sunday 4th July 2027 - Eastbourne Station"
+  // - "Historic buses serving many local destinations"; "Open toppers to
+  //   Beachy Head and Birling Gap"; "A seafront service using preserved
+  //   Eastbourne Buses"; "Sales stands on station concourse"
+  // - "Programme/timetable £10.00 on the day or £9.50 in advance"; advance
+  //   orders by email to steven.wood@clara.co.uk
+  // - www.eastbourne-classicbus.co.uk / facebook.com/classicbuseseastbourne
+  // Ride fares are not stated on the flyer, so no ride price is shown.
+  // Photo: the line-up of preserved Eastbourne buses from the flyer (stored
+  // upside down in the docx, rotated upright and resized to 1200x900).
+  {
+    id: 1749,
+    name: "Eastbourne Classic Bus Running Day",
+    type: "show",
+    categories: ["classic"],
+    region: "South East",
+    county: "East Sussex",
+    town: "Eastbourne",
+    venue: "Eastbourne Railway Station, Eastbourne, East Sussex",
+    start: "2027-07-04",
+    end: "2027-07-04",
+    img: 2272281,
+    imgUrl: "https://careventsnearme.uk/photos/eastbourne-classic-bus-line-up.jpg",
+    organiser: "Eastbourne Classic Bus",
+    desc:
+      "Eastbourne Classic Bus brings historic buses back into service from Eastbourne Railway Station on Sunday 4 July 2027. Heritage buses run to many local destinations, open-toppers head out to Beachy Head and Birling Gap, and a seafront service runs with preserved Eastbourne Buses, with sales stands on the station concourse. The programme and timetable costs £10 on the day or £9.50 in advance; to order one in advance, email steven.wood@clara.co.uk.",
+    tiers: [
+      { name: "Programme/timetable, in advance", price: 9.5 },
+      { name: "Programme/timetable, on the day", price: 10 },
+    ],
+    free: false,
+    bookingUrl: "https://www.eastbourne-classicbus.co.uk/",
   },
 ];
