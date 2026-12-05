@@ -54,7 +54,7 @@ staged under locally (this tripped us up with the Aynho photos on 15 Oct 2026).
 
 | File | Event | Given by | Date | Credit as |
 | --- | --- | --- | --- | --- |
-| `moc-microcar-rally-2026-line-up.jpg` | MOC Microcar Rally 2027 (events/1748) — in use as `imgUrl` (his "16338.jpg", line of Messerschmitts and microcars on a playing field at the 2026 rally, resized to 1200x900) | Dennis Shaw, Messerschmitt Owners' Club rally organiser (denshaw51@gmail.com) | 5 Dec 2026 | — (sent as "Pictures from our 2026 Rally as requested"; no credit asked for yet) |
+| `moc-microcar-rally-2026-line-up.jpg` | MOC Microcar Rally 2027 (events/1748) — in use as `imgUrl` (his "16338.jpg", line of Messerschmitts and microcars on a playing field at the 2026 rally, resized to 1200x900) | Dennis Shaw, Messerschmitt Owners' Club rally organiser (denshaw51@gmail.com) | 5 Dec 2026 | "Editor, Kabinews" (Dennis, 5 Dec 2026: "Editor Kabinews."); set in IMAGE_CREDITS in lib/venueImages.ts |
 | `moc-microcar-rally-2026-on-the-green.jpg` | MOC Microcar Rally 2027 (events/1748) — spare (his "Parked_on_the_green_cropped.jpg", 1200x977) | Dennis Shaw (as above) | 5 Dec 2026 | — |
 | `moc-microcar-rally-2026-garden.jpg` | MOC Microcar Rally 2027 (events/1748) — spare (his "garden_2_cropped.jpg", 1200x821) | Dennis Shaw (as above) | 5 Dec 2026 | — |
 | `eastbourne-classic-bus-line-up.jpg` | Eastbourne Classic Bus Running Day (events/1749) — in use as `imgUrl` (four preserved Eastbourne buses under the station canopy, from his 2027 flyer "Eastbourne_Poster_2027.docx"; rotated upright, resized to 1200x900) | Steven Wood, Eastbourne Classic Bus (steven.wood@clara.co.uk) | 4 Dec 2026 | — (sent with "Happy for the event to be listed"; no credit asked for) |
