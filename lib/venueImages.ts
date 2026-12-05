@@ -68,6 +68,13 @@ const THREE_CASTLES_PHOTO =
 const CLASSICS_ON_THE_COMMON_PHOTO =
   "https://careventsnearme.uk/photos/cotc-2025-crowd.jpg";
 
+// MOC Microcar Rally — 2026 rally photos given by Dennis Shaw (rally organiser,
+// Messerschmitt Owners' Club), 5 Dec 2026. Asked who to credit, he replied
+// "Editor Kabinews." Used as the seed row's `imgUrl` in lib/seed12.ts
+// (id 1748); this constant exists so IMAGE_CREDITS can key on the same string.
+const MOC_MICROCAR_RALLY_PHOTO =
+  "https://careventsnearme.uk/photos/moc-microcar-rally-2026-line-up.jpg";
+
 // NOTE: track days previously rotated through three photos from
 // cdn.trackdays.co.uk. Those were that company's own marketing images, and we
 // were applying them to track days run by nine different operators (MSV,
@@ -383,6 +390,8 @@ export const IMAGE_CREDITS: Record<string, string> = {
   // Given by John Murray, Classics on the Common, 24 Nov 2026: copyright to be
   // acknowledged; ground-level shots are Steve Collins Photography.
   [CLASSICS_ON_THE_COMMON_PHOTO]: "Steve Collins Photography",
+  // Given by Dennis Shaw, MOC Microcar Rally, 5 Dec 2026: credit "Editor Kabinews."
+  [MOC_MICROCAR_RALLY_PHOTO]: "Editor, Kabinews",
 };
 
 /**
