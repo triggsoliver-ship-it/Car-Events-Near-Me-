@@ -552,6 +552,8 @@ export const SEED_12: CarEvent[] = [
     start: "2027-07-29",
     end: "2027-08-01",
     img: 248687,
+    // Photos from the 2026 rally sent by Dennis Shaw 5 Dec 2026 (spares in public/photos/README.md).
+    imgUrl: "https://careventsnearme.uk/photos/moc-microcar-rally-2026-line-up.jpg",
     organiser: "Messerschmitt Owners' Club",
     desc:
       "The Messerschmitt Owners' Club Microcar Rally comes to Bramblewood Caravan Park near Whitchurch, Shropshire, from Thursday 29 July to Sunday 1 August 2027, and all microcars are welcome, not just Messerschmitts. It's a camping weekend for microcar owners: the 2026 rally had road runs out into the countryside, a club concours and a traditional Sunday show day with an auction and prize giving. The 2027 itinerary is still to be announced. In 2026 rally entry was £18 per car or family, with camping at £14 a night (pitch only) plus £4 a night for electric hook-up. Bookings are made on the club's rally booking form, returned to organiser Dennis Shaw (denshaw51@gmail.com).",
