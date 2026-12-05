@@ -54,6 +54,7 @@ staged under locally (this tripped us up with the Aynho photos on 15 Oct 2026).
 
 | File | Event | Given by | Date | Credit as |
 | --- | --- | --- | --- | --- |
+| `eastbourne-classic-bus-line-up.jpg` | Eastbourne Classic Bus Running Day (events/1749) — in use as `imgUrl` (four preserved Eastbourne buses under the station canopy, from his 2027 flyer "Eastbourne_Poster_2027.docx"; rotated upright, resized to 1200x900) | Steven Wood, Eastbourne Classic Bus (steven.wood@clara.co.uk) | 4 Dec 2026 | — (sent with "Happy for the event to be listed"; no credit asked for) |
 | `sandown-motor-show-logo.jpg` | The Sandown Motor Show (events/1728) — in use as `imgUrl` (their show logo image, "sandown-motor-show-listing-image.jpg", resized to 1200x771; new show, so no event photos yet) | Jay Jones, Daily Driven Events (info@dailydrivenevents.com) | 4 Dec 2026 | — ("No credit needed.") |
 | `swanage-carnival-2026-ford-model-a.jpg` | Swanage Carnival Classic Motor Show (events/1721) — in use as `imgUrl` (his "Carnival_Car_Show_2026-8247.jpg", Ford Model A roadster, resized to 1200x798) | Kevin Langdon, Vice Chair, Swanage Carnival (vicechair@swanagecarnival.com), forwarded by organiser Jeff Soulsby (jjsoulsby@gmail.com) | 3 Dec 2026 | — (no credit asked for yet; asked whether they want one) |
 | `swanage-carnival-2026-bentley.jpg` | Swanage Carnival Classic Motor Show (events/1721) — spare (his "Carnival_Car_Show_2026-8181.jpg", 1200x798) | Kevin Langdon (as above) | 3 Dec 2026 | — |
