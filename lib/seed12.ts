@@ -482,7 +482,7 @@ export const SEED_12: CarEvent[] = [
     img: 17075732,
     organiser: "Ultimate Meets",
     desc:
-      "The Ultimate BMW Meet returns to the British Motor Museum at Gaydon on Sunday 25 April 2027, from 10am to 3pm: a huge gathering of BMWs and MINIs, with the MINIs on the Hill display back for its second year. Your ticket also gets you into the Museum and the Collections Centre. Advance tickets are £22.50 for adults, £9 for children and £19 for concessions. Want to show your car? Apply to Ultimate Meets first (info@ultimatemeets.co.uk); approved cars get a code to buy an exhibitor ticket (£22.50 per adult), with exhibitor gates opening at 7.30am and display cars in place by 9.30am. Annual Passes and promotional vouchers aren't valid for this event.",
+      "The Ultimate BMW Meet returns to the British Motor Museum at Gaydon on Sunday 25 April 2027, from 10am to 3pm: a huge gathering of BMWs and MINIs, with the MINIs on the Hill display back for its second year. Your ticket also gets you into the Museum and the Collections Centre. Advance tickets are £22.50 for adults, £9 for children and £19 for concessions. Want to show your car? Club and non-club cars are both welcome: apply to Ultimate Meets first, by email to info@ultimatemeets.co.uk or through their socials (Facebook: Ultimate BMW Meet; Instagram: @ultimatebmwmeetuk; TikTok: @ultimatebmwofficial; Ultimate Meets UK on Instagram and Facebook); approved cars get a code to buy an exhibitor ticket (£22.50 per adult), with exhibitor gates opening at 7.30am and display cars in place by 9.30am. Annual Passes and promotional vouchers aren't valid for this event.",
     tiers: [
       { name: "Adult (advance)", price: 22.5 },
       { name: "Child (advance)", price: 9 },
@@ -498,8 +498,14 @@ export const SEED_12: CarEvent[] = [
   // vehicles in place by 9.30am; "£18 per adult, £9 per child, £16 per
   // concession"; exhibitor tickets "£18 per adult"; "as long as your car was
   // made by a German manufacturer"; exhibitors apply to the event partner
-  // first. NO 2027 DATE YET: dates stay on the 2026 meet with datesTBA; when
-  // Parmi sends the date, set start/end, update prices and delete datesTBA.
+  // first.
+  // UPDATED 7 Dec 2026 from Parmi Singh's email of 5 Dec 2026 18:21: "it will be
+  // Sunday August 8th 2027, ticket pricing will be the same as ultimate bmw
+  // 2027"; "Car clubs and non car club members are able to display - best way
+  // would be to contact on social media platforms ... or email
+  // info@ultimatemeets.co.uk". He plans to announce it officially around the
+  // end of January 2027. 2027 opening times not given, so 2026 times are
+  // labelled as 2026.
   {
     id: 1747,
     name: "The Ultimate German Car Meet",
@@ -508,18 +514,17 @@ export const SEED_12: CarEvent[] = [
     county: "Warwickshire",
     town: "Gaydon",
     venue: "British Motor Museum, Gaydon, Warwickshire",
-    start: "2026-08-09",
-    end: "2026-08-09",
-    datesTBA: "2027 date TBA (August)",
+    start: "2027-08-08",
+    end: "2027-08-08",
     img: 17075732,
     organiser: "Ultimate Meets",
     desc:
-      "The Ultimate German Car Meet brings German cars of every make to the British Motor Museum at Gaydon each August: if it was made by a German manufacturer, it's welcome. The 2026 meet ran from 9.30am to 3pm, and tickets include the Museum and the Collections Centre. In 2026 advance tickets were £18 for adults, £9 for children and £16 for concessions. To show your car, apply to Ultimate Meets first (info@ultimatemeets.co.uk); exhibitor places are strictly limited, and approved cars book an exhibitor ticket (£18 per adult in 2026). The 2027 date is still to be announced.",
+      "The Ultimate German Car Meet returns to the British Motor Museum at Gaydon on Sunday 8 August 2027, and if your car was made by a German manufacturer, it's welcome. Tickets include the Museum and the Collections Centre, and 2027 prices match the Ultimate BMW Meet: £22.50 for adults, £9 for children and £19 for concessions in advance. The 2026 meet ran from 9.30am to 3pm. Club and non-club cars can both display: apply to Ultimate Meets first, by email to info@ultimatemeets.co.uk or through their socials (Facebook: Ultimate German Car Meet; Instagram: ultimate german car meet uk; TikTok: ultimate german car meet; Ultimate Meets UK on Instagram and Facebook). Exhibitor places are limited, and approved cars book an exhibitor ticket (£22.50 per adult).",
     tiers: [
-      { name: "Adult (advance, 2026 price; 2027 not yet confirmed)", price: 18 },
-      { name: "Child (advance, 2026 price)", price: 9 },
-      { name: "Concession (advance, 2026 price)", price: 16 },
-      { name: "Show car exhibitor, per adult (approved cars only, 2026 price)", price: 18 },
+      { name: "Adult (advance)", price: 22.5 },
+      { name: "Child (advance)", price: 9 },
+      { name: "Concession (advance)", price: 19 },
+      { name: "Show car exhibitor, per adult (approved cars only)", price: 22.5 },
     ],
     free: false,
     bookingUrl: "https://www.britishmotormuseum.co.uk/whats-on/the-ultimate-german-car-meet",
@@ -602,5 +607,49 @@ export const SEED_12: CarEvent[] = [
     ],
     free: false,
     bookingUrl: "https://www.eastbourne-classicbus.co.uk/",
+  },
+
+  // Rali Glyndŵr 2027 (Pre-War Minor Network) — added 7 Dec 2026. Jeremy Evans
+  // (PWMN rally host, morrismulliner@gmail.com) replied 6 Dec 2026 08:02 to the
+  // 2 Dec outreach: "happy for you to list this event". He also offered
+  // details of the 2028 event (centenary of the Morris Minor and MG M-type)
+  // once they have them.
+  //
+  // Verified 7 Dec 2026 on prewarminor.com/2027-pwmn-rali-glyndwr and the
+  // Rali-Glyndwr.pdf entry form linked from it:
+  // - "Rali Glyndŵr – Friday 11th to Sunday 13th June 2027"; "our 17th rally"
+  // - base "Aberystwyth Park Lodge Hotel", "on the edge of Aberystwyth town"
+  //   (no street address/postcode on the page, so none given here)
+  // - Saturday route "starts in Aberystwyth and travels through some amazing
+  //   countryside, north to Machynlleth"; Friday meet and greet, Saturday
+  //   "Annual Dinner and Awards Ceremony", Sunday farewell evening
+  // - "your entry fee of £25"; "capped at 30"; no competitive element;
+  //   vehicles must be road legal
+  // - hotel group rate "£165 for double occupancy and £155 for single
+  //   occupancy per night", book on 01970 636333 quoting PWMN2027
+  // - dinner and other options costs "requested separately by email in
+  //   March/April" (not stated, so not shown). No entry deadline stated.
+  // Jeremy's home address and mobile are on the form but deliberately not
+  // repeated here; the listing links to the page.
+  {
+    id: 1750,
+    name: "Rali Glyndŵr 2027 (Pre-War Minor Network Rally)",
+    type: "meet",
+    categories: ["classic"],
+    region: "Wales",
+    county: "Ceredigion",
+    town: "Aberystwyth",
+    venue: "Aberystwyth Park Lodge Hotel, Aberystwyth, Ceredigion",
+    start: "2027-06-11",
+    end: "2027-06-13",
+    img: 2272281,
+    organiser: "Pre-War Minor Network",
+    desc:
+      "Rali Glyndŵr is the Pre-War Minor Network's 17th rally, running from Friday 11 to Sunday 13 June 2027 and based at the Aberystwyth Park Lodge Hotel on the edge of Aberystwyth. It opens with a Friday evening meet and greet. On Saturday the route heads out from Aberystwyth through some superb mid-Wales countryside, north to Machynlleth, home of Owain Glyndŵr's Parliament building, and the day ends with the Annual Dinner and Awards Ceremony. A Sunday route and farewell evening round off the weekend. There's no competitive element, but every car must be road legal. Entry is £25, and places are capped at 30 entries, so book early. To enter, download the entry form from the Network's rally page and return it to the rally host, Jeremy Evans (morrismulliner@gmail.com). Dinner and other options are paid separately, with details by email in March/April. The hotel has a group rate of £165 a night for a double or £155 for a single: ring 01970 636333 and quote PWMN2027. June is peak season, so book rooms early.",
+    tiers: [
+      { name: "Rally entry", price: 25 },
+    ],
+    free: false,
+    bookingUrl: "https://www.prewarminor.com/2027-pwmn-rali-glyndwr",
   },
 ];
