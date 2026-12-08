@@ -445,6 +445,8 @@ export const SEED_12: CarEvent[] = [
     start: "2027-08-30",
     end: "2027-08-30",
     img: 2272281,
+    // Photo of the classic vehicle display at a past fayre, sent by Paul Buttolph 8 Dec 2026 (see public/photos/README.md).
+    imgUrl: "https://careventsnearme.uk/photos/verwood-rustic-fayre-classic-line-up.jpg",
     organiser: "Rotary Club of Verwood",
     desc:
       "The Rotary Club of Verwood's Rustic Fayre fills Potterne Park on August Bank Holiday Monday, 30 August 2027, and its classic vehicle display is one of the highlights: visitors vote for their favourite to win Best in Show, and in the afternoon the vehicles take part in a 'start your engines' engine run, right where they are parked. Around it there's live music, duck races, a dog show, a magic show, a beer tent, a free games area and an arena programme from noon (the 2027 arena line-up is still being confirmed). The 2026 fayre raised £12,500. Car bookings are handled by the Wessex TR Register, with a booking link on the Rotary Club's website once it goes live; a car ticket includes entry for two people and a programme. Classic vehicle enquiries: community@verwoodrotary.org.uk.",
