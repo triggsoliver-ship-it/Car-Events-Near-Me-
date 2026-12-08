@@ -482,6 +482,8 @@ export const SEED_12: CarEvent[] = [
     start: "2027-04-25",
     end: "2027-04-25",
     img: 17075732,
+    // Photo from the 2026 meet sent by Parmi Singh 7 Dec 2026 (spares in public/photos/README.md).
+    imgUrl: "https://careventsnearme.uk/photos/ultimate-bmw-meet-2026-m-cars.jpg",
     organiser: "Ultimate Meets",
     desc:
       "The Ultimate BMW Meet returns to the British Motor Museum at Gaydon on Sunday 25 April 2027, from 10am to 3pm: a huge gathering of BMWs and MINIs, with the MINIs on the Hill display back for its second year. Your ticket also gets you into the Museum and the Collections Centre. Advance tickets are £22.50 for adults, £9 for children and £19 for concessions. Want to show your car? Club and non-club cars are both welcome: apply to Ultimate Meets first, by email to info@ultimatemeets.co.uk or through their socials (Facebook: Ultimate BMW Meet; Instagram: @ultimatebmwmeetuk; TikTok: @ultimatebmwofficial; Ultimate Meets UK on Instagram and Facebook); approved cars get a code to buy an exhibitor ticket (£22.50 per adult), with exhibitor gates opening at 7.30am and display cars in place by 9.30am. Annual Passes and promotional vouchers aren't valid for this event.",
@@ -519,6 +521,8 @@ export const SEED_12: CarEvent[] = [
     start: "2027-08-08",
     end: "2027-08-08",
     img: 17075732,
+    // Photo from the 2026 meet sent by Parmi Singh 5 and 7 Dec 2026 (see public/photos/README.md).
+    imgUrl: "https://careventsnearme.uk/photos/ultimate-german-car-meet-2026-panorama.jpg",
     organiser: "Ultimate Meets",
     desc:
       "The Ultimate German Car Meet returns to the British Motor Museum at Gaydon on Sunday 8 August 2027, and if your car was made by a German manufacturer, it's welcome. Tickets include the Museum and the Collections Centre, and 2027 prices match the Ultimate BMW Meet: £22.50 for adults, £9 for children and £19 for concessions in advance. The 2026 meet ran from 9.30am to 3pm. Club and non-club cars can both display: apply to Ultimate Meets first, by email to info@ultimatemeets.co.uk or through their socials (Facebook: Ultimate German Car Meet; Instagram: ultimate german car meet uk; TikTok: ultimate german car meet; Ultimate Meets UK on Instagram and Facebook). Exhibitor places are limited, and approved cars book an exhibitor ticket (£22.50 per adult).",

@@ -75,6 +75,15 @@ const CLASSICS_ON_THE_COMMON_PHOTO =
 const MOC_MICROCAR_RALLY_PHOTO =
   "https://careventsnearme.uk/photos/moc-microcar-rally-2026-line-up.jpg";
 
+// Ultimate BMW Meet and Ultimate German Car Meet — 2026 photos given by Parmi
+// Singh (Ultimate Meets, info@ultimatemeets.co.uk), 5 and 7 Dec 2026. On
+// credit he wrote: "Credited can just be the instagram or facebook handle".
+// Used as the seed rows' `imgUrl` in lib/seed12.ts (ids 1746 and 1747).
+const ULTIMATE_BMW_MEET_PHOTO =
+  "https://careventsnearme.uk/photos/ultimate-bmw-meet-2026-m-cars.jpg";
+const ULTIMATE_GERMAN_CAR_MEET_PHOTO =
+  "https://careventsnearme.uk/photos/ultimate-german-car-meet-2026-panorama.jpg";
+
 // NOTE: track days previously rotated through three photos from
 // cdn.trackdays.co.uk. Those were that company's own marketing images, and we
 // were applying them to track days run by nine different operators (MSV,
@@ -392,6 +401,12 @@ export const IMAGE_CREDITS: Record<string, string> = {
   [CLASSICS_ON_THE_COMMON_PHOTO]: "Steve Collins Photography",
   // Given by Dennis Shaw, MOC Microcar Rally, 5 Dec 2026: credit "Editor Kabinews."
   [MOC_MICROCAR_RALLY_PHOTO]: "Editor, Kabinews",
+  // Given by Parmi Singh, Ultimate Meets, 7 Dec 2026: "Credited can just be the
+  // instagram or facebook handle". BMW: the Instagram handle he gave on 5 Dec.
+  // German: he gave no exact Instagram handle ("ultimate german car meet uk"),
+  // so the Facebook page name he gave is used rather than a guessed handle.
+  [ULTIMATE_BMW_MEET_PHOTO]: "@ultimatebmwmeetuk",
+  [ULTIMATE_GERMAN_CAR_MEET_PHOTO]: "Ultimate German Car Meet on Facebook",
 };
 
 /**
