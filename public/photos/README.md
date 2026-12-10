@@ -88,6 +88,8 @@ staged under locally (this tripped us up with the Aynho photos on 15 Oct 2026).
 | `AynhoClassicCarShow26-2.jpeg` | Aynho Classic Car Show (events/1705) — in use as `imgUrl` | Jerry Stephenson (Jerry.stephenson@aynho-pc.gov.uk) | 15 Oct 2026 | — (no credit asked for or needed) |
 | `AynhoClassicCarShow26-1.jpeg` | Aynho Classic Car Show (events/1705) — spare, not currently used | Jerry Stephenson (Jerry.stephenson@aynho-pc.gov.uk) | 15 Oct 2026 | — (no credit asked for or needed) |
 | `AynhoClassicCarShow26-3.jpeg` | Aynho Classic Car Show (events/1705) — spare, not currently used | Jerry Stephenson (Jerry.stephenson@aynho-pc.gov.uk) | 15 Oct 2026 | — (no credit asked for or needed) |
+| `rali-glyndwr-pwmn-line-up.jpg` | Rali Glyndŵr 2027 (events/1750) — banner: MG and Morris Minor line-up, "from last year" (plates read "1066 Rally") | Jeremy Evans, PWMN rally host (morrismulliner@gmail.com) | 7 Dec 2026 | — (no credit asked for) |
+| `rali-glyndwr-pwmn-field.jpg` | Rali Glyndŵr 2027 (events/1750) — spare, not currently used (cars on the grass, same rally) | Jeremy Evans, PWMN rally host (morrismulliner@gmail.com) | 7 Dec 2026 | — (no credit asked for) |
 
 **Note on `dorset-blind-association-motor-show.jpg`:** added via the `file_upload` route (an attachment forwarded through Claude in chat), not a local drag-and-drop, so the usual "resize before uploading" step in rule 5 wasn't available — only the exact attachment file could be uploaded, not a recompressed copy. It landed at ~1.19 MB, well over the 40–280 KB guideline. Works fine, just heavier than it should be. Worth swapping for a resized version (≈1200×800, optimised JPEG) next time anyone's in there.
 
