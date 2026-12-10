@@ -649,6 +649,9 @@ export const SEED_12: CarEvent[] = [
     start: "2027-06-11",
     end: "2027-06-13",
     img: 2272281,
+    // Photos "from last year" sent by Jeremy Evans 7 Dec 2026 (rally plates read "1066 Rally")
+    // (spare in public/photos/README.md). No credit asked for.
+    imgUrl: "https://careventsnearme.uk/photos/rali-glyndwr-pwmn-line-up.jpg",
     organiser: "Pre-War Minor Network",
     desc:
       "Rali Glyndŵr is the Pre-War Minor Network's 17th rally, running from Friday 11 to Sunday 13 June 2027 and based at the Aberystwyth Park Lodge Hotel on the edge of Aberystwyth. It opens with a Friday evening meet and greet. On Saturday the route heads out from Aberystwyth through some superb mid-Wales countryside, north to Machynlleth, home of Owain Glyndŵr's Parliament building, and the day ends with the Annual Dinner and Awards Ceremony. A Sunday route and farewell evening round off the weekend. There's no competitive element, but every car must be road legal. Entry is £25, and places are capped at 30 entries, so book early. To enter, download the entry form from the Network's rally page and return it to the rally host, Jeremy Evans (morrismulliner@gmail.com). Dinner and other options are paid separately, with details by email in March/April. The hotel has a group rate of £165 a night for a double or £155 for a single: ring 01970 636333 and quote PWMN2027. June is peak season, so book rooms early.",
