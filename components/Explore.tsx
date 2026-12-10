@@ -115,7 +115,7 @@ export default function Explore({ events }: { events: CarEvent[] }) {
               <Link key={e.id} href={`/events/${e.id}`} className="card">
                 <div className="imgwrap" style={{ background: grad }}>
                   <div className="photo" style={{ position: "absolute", inset: 0, background: grad, backgroundSize: "cover", backgroundPosition: "center" }}>
-                    <img className="photo" loading="lazy" src={eventImg(e, 900, 560)} alt="" onError={(ev) => { (ev.currentTarget as HTMLImageElement).style.display = "none"; }} />
+                    <img className="photo" loading="lazy" src={eventImg(e, 900, 560)} alt={e.name} onError={(ev) => { (ev.currentTarget as HTMLImageElement).style.display = "none"; }} />
                   </div>
                   <div className="scrim" />
                   <span className="tag">{e.type}</span>
