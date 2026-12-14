@@ -39,4 +39,49 @@ export const SEED_13: CarEvent[] = [
     tiers: [],
     bookingUrl: "https://www.tractorfest.co.uk/prices/",
   },
+
+  // Shanes Castle May Day Steam Rally 2027 — added 14 Dec 2026. Rachel
+  // (Booking Office, shanescastlebookings@gmail.com) said yes on 30 Nov 2026
+  // ("we would love to have a page on the site") and asked us to wait for
+  // their new website. On 14 Dec 2026 15:48 she sent the new site, the dates
+  // ("Sunday 2nd & Monday 3rd May 2027 from 10am onwards") and an aerial
+  // photo: "I am happy for you to use". The photo carries the watermark
+  // "Photos by Brian Millar", so he is credited in IMAGE_CREDITS.
+  //
+  // Verified 14 Dec 2026 on shanescastlesteamrally.co.uk (home, /prices, /map):
+  // - "Sunday 2nd & Monday 3rd May 2027"; "Rally Open 10am - 5pm"
+  // - "Shanes Castle Estate, near Antrim" (no road or postcode on the new
+  //   site, so none given here)
+  // - "15k-18k over the two days"; "over 800 exhibitors"; logo "Est. 2000"
+  // - Early Bird: Adult £17, Students (11-17yrs) £11, Children (10 and under)
+  //   free; car parking free; tickets also "at the gate by cash or card" (gate
+  //   price not stated, so not shown); fast-track lane for pre-booked tickets
+  // - dogs welcome on leads
+  // - tickets on Ticketebo; exhibitor, trader, camping and craft bookings on
+  //   the site's /bookings page ("Exhibitors will be able to enter their
+  //   vehicles shortly" — Rachel, 14 Dec)
+  {
+    id: 1752,
+    name: "Shanes Castle May Day Steam Rally",
+    type: "show",
+    categories: ["classic"],
+    region: "Northern Ireland",
+    county: "County Antrim",
+    town: "Antrim",
+    venue: "Shanes Castle Estate, near Antrim, County Antrim",
+    start: "2027-05-02",
+    end: "2027-05-03",
+    img: 2272281,
+    imgUrl: "https://careventsnearme.uk/photos/shanes-castle-steam-rally-aerial.jpg",
+    organiser: "Shanes Castle Steam Rally",
+    desc:
+      "The Shanes Castle May Day Steam Rally fills the Shanes Castle Estate near Antrim over the May bank holiday: Sunday 2 and Monday 3 May 2027, open 10am to 5pm both days. Running since 2000, it draws over 800 exhibitors and crowds of 15,000 to 18,000 across the two days. Expect steam engines, vintage tractors, commercial vehicles, classic cars, stationary engines, threshing mills and stonebreakers, with working arenas for threshing, baling, timber sawing and stone breaking. Craft demonstrations include blacksmithing, stone carving, basket weaving and bread baking, and there are steam engine rides, a fairground with more than thirty rides and side shows, a mobile open farm, stunt riding, RTC rescue, birds of prey and Army displays. Early-bird tickets are £17 for adults and £11 for students aged 11 to 17, and children aged 10 and under go free. Car parking is free. Tickets are also sold at the gate by cash or card, and pre-booked ticket holders get a fast-track lane. Dogs are welcome on leads. Exhibitors, traders, campers and craft stalls book through the rally website's 2027 bookings page. Enquiries: shanescastlebookings@gmail.com.",
+    tiers: [
+      { name: "Early Bird Adult", price: 17 },
+      { name: "Early Bird Student (11-17)", price: 11 },
+      { name: "Child (10 and under)", price: 0 },
+    ],
+    free: false,
+    bookingUrl: "https://www.ticketebo.co.uk/shanes-castle-steam-rally/shanes-castle-may-day-steam-rally-2027",
+  },
 ];

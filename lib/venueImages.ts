@@ -75,6 +75,12 @@ const CLASSICS_ON_THE_COMMON_PHOTO =
 const MOC_MICROCAR_RALLY_PHOTO =
   "https://careventsnearme.uk/photos/moc-microcar-rally-2026-line-up.jpg";
 
+// Aerial photo of the Shanes Castle May Day Steam Rally, sent by Rachel
+// (Booking Office, shanescastlebookings@gmail.com) on 14 Dec 2026: "I am
+// happy for you to use". Watermarked "Photos by Brian Millar".
+const SHANES_CASTLE_PHOTO =
+  "https://careventsnearme.uk/photos/shanes-castle-steam-rally-aerial.jpg";
+
 // Ultimate BMW Meet and Ultimate German Car Meet — 2026 photos given by Parmi
 // Singh (Ultimate Meets, info@ultimatemeets.co.uk), 5 and 7 Dec 2026. On
 // credit he wrote: "Credited can just be the instagram or facebook handle".
@@ -407,6 +413,8 @@ export const IMAGE_CREDITS: Record<string, string> = {
   // so the Facebook page name he gave is used rather than a guessed handle.
   [ULTIMATE_BMW_MEET_PHOTO]: "@ultimatebmwmeetuk",
   [ULTIMATE_GERMAN_CAR_MEET_PHOTO]: "Ultimate German Car Meet on Facebook",
+  // Watermark on the photo Rachel sent, 14 Dec 2026: "Photos by Brian Millar".
+  [SHANES_CASTLE_PHOTO]: "Brian Millar",
 };
 
 /**
