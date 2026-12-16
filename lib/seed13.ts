@@ -21,6 +21,10 @@ export const SEED_13: CarEvent[] = [
   // (charity 1001191); "donated over £220,000" since 2013. No 2027 prices or
   // opening times published yet, so none shown. Booking link = the site's
   // prices page until the 2027 SRV (TicketSrv) link is live.
+  //
+  // Photo: Lucy sent "20250817-Tractorest25-0027.jpg" on 16 Dec 2026 11:09
+  // ("I've attached a photo for use"), classic cars and a Model T van at the
+  // 2025 show. No credit asked for, so no IMAGE_CREDITS entry.
   {
     id: 1751,
     name: "Biddenden Tractorfest",
@@ -33,6 +37,7 @@ export const SEED_13: CarEvent[] = [
     start: "2027-08-21",
     end: "2027-08-22",
     img: 2272281,
+    imgUrl: "https://careventsnearme.uk/photos/biddenden-tractorfest-2025-classics.jpg",
     organiser: "Biddenden Tractorfest",
     desc:
       "Biddenden Tractorfest returns to the fields of Holden Farm, Sissinghurst Road, on Saturday 21 and Sunday 22 August 2027, its 13th year. Tractors are the heart of it, with around 300 expected to exhibit over the weekend, alongside steam engines, horticultural machinery, stationary engines, classic cars and emergency vehicles. The arenas have vehicle displays, falconry, a fun dog show and a sheep show, plus craft demonstrations such as wood turning, spinning and chainsaw carving, with live music, local food and drink and a curated line-up of local businesses, makers and charities. It's run entirely by volunteers with the support of the Kent County Agricultural Society, and since 2013 it has donated over £220,000 to local charities and groups. Tickets go on sale in spring 2027. Each day has a capacity limit and the organisers expect tickets to sell out in advance, with none available on the gate, so book early. Classic car, motorcycle and commercial vehicle owners apply to exhibit through the Exhibit page on the Tractorfest website. Enquiries: info@tractorfest.co.uk.",
