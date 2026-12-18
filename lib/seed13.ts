@@ -89,4 +89,38 @@ export const SEED_13: CarEvent[] = [
     free: false,
     bookingUrl: "https://www.ticketebo.co.uk/shanes-castle-steam-rally/shanes-castle-may-day-steam-rally-2027",
   },
+
+  // London to Southend Classic Vehicle Run 2027 — added 18 Dec 2026. Craig
+  // Smith (london2southendvehiclerun@outlook.com) replied 17 Dec 2026 19:45 to
+  // the 2 Dec follow-up: "I had to wait for Southend Council to approve the
+  // date of the 25th July 2027 before we could advertise the date and now we
+  // are ready to advertise the date, we dont advertise entry to non members
+  // of our club until April 2027."
+  //
+  // Verified 18 Dec 2026 in the browser on essexclassicvehicles.co.uk/l2s:
+  // "Save the Date Sunday 25th July 2027"; "Application dates will be
+  // released in the spring"; starts "from Fairlop Waters Country Park in
+  // Ilford", "approximately 50 miles" of Essex roads and lanes to Southend on
+  // Sea; "open to all vehicles, cars, bikes, light goods and military age 25
+  // and older"; navigator advised; can join "directly at Southend"; "The
+  // finish again was at Southchurch Park East, Southend" (latest run); "helps
+  // raise money for local charities". No 2027 times, fees or finish venue
+  // published, so none shown. No photo yet: stock fallback image.
+  {
+    id: 1753,
+    name: "London to Southend Classic Vehicle Run",
+    type: "classic",
+    region: "East of England",
+    county: "Essex",
+    town: "Southend-on-Sea",
+    venue: "Starts at Fairlop Waters Country Park, Ilford, and finishes in Southend-on-Sea",
+    start: "2027-07-25",
+    end: "2027-07-25",
+    img: 248687,
+    organiser: "South Eastern Vintage & Classic Vehicle Club",
+    desc:
+      "The South Eastern Vintage & Classic Vehicle Club's annual pilgrimage to the seaside returns on Sunday 25 July 2027. The London to Southend Classic Vehicle Run sets off from Fairlop Waters Country Park in Ilford and follows roughly 50 miles of Essex roads and country lanes before dropping down into Southend-on-Sea. It is open to cars, motorcycles, light goods and military vehicles aged 25 years and older. The route is driven from written run instructions, so a navigator is a good idea, and owners whose vehicles are not up to the full distance can join the club directly at Southend. Recent runs have come along the seafront before finishing at Southchurch Park East, where everyone gathers to catch up. The event helps raise money for local charities. Entry for drivers who are not club members opens in April 2027, through the club's run page. Enquiries: london2southendvehiclerun@outlook.com.",
+    tiers: [],
+    bookingUrl: "https://www.essexclassicvehicles.co.uk/l2s",
+  },
 ];
