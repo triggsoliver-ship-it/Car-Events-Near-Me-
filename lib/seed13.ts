@@ -123,4 +123,55 @@ export const SEED_13: CarEvent[] = [
     tiers: [],
     bookingUrl: "https://www.essexclassicvehicles.co.uk/l2s",
   },
+
+  // British Commercial Vehicle Museum, Classic Motorcycle Show and Autumn
+  // Transport Show 2027 — added 22 Dec 2026 from Alice's 19 Dec 2026 14:22
+  // email (enquiries@britishcommercialvehiclemuseum.com) listing the 2027
+  // dates. The museum's general listing (1726, lib/seed11.ts) is now the
+  // Spring Transport Show.
+  //
+  // Verified 22 Dec 2026 on the museum's event pages: "23 May 2027", "In
+  // conjunction with the VMCC ... Veteran, Vintage and Classic motorcycles
+  // ... Open to non-member owners also", "Non-Members' Entries are FREE";
+  // "26 Sep 2027", "Our annual show of Classic Trucks, Buses, Vans and Cars,
+  // including some surprises from overseas", Lorry Driving Simulator and
+  // cinema, "Vehicle Entries are FREE". No show times or visitor prices
+  // published, so none shown.
+  {
+    id: 1754,
+    name: "Classic Motorcycle Show (British Commercial Vehicle Museum)",
+    type: "show",
+    categories: ["classic"],
+    region: "North West",
+    county: "Lancashire",
+    town: "Leyland",
+    venue: "British Commercial Vehicle Museum, King Street, Leyland, Lancashire, PR25 2LE",
+    start: "2027-05-23",
+    end: "2027-05-23",
+    img: 2272281,
+    organiser: "British Commercial Vehicle Museum",
+    desc:
+      "The British Commercial Vehicle Museum in Leyland hosts its Classic Motorcycle Show on Sunday 23 May 2027, run in conjunction with the Vintage Motor Cycle Club (VMCC). Expect veteran, vintage and classic motorcycles. The show is open to owners who aren't VMCC members too, and their entries are free. The museum's own collection of Leyland, Albion, AEC, Maudslay, Thornycroft and Scammell vehicles is on display as well. Show times and visitor prices aren't published yet, so check the museum's website before you travel. The museum is 3 minutes from M6 junction 28.",
+    tiers: [],
+    bookingUrl: "https://www.britishcommercialvehiclemuseum.com/upcoming-events/classic-motorcycle-show/",
+  },
+
+  {
+    id: 1755,
+    name: "Autumn Transport Show (British Commercial Vehicle Museum)",
+    type: "show",
+    categories: ["classic"],
+    region: "North West",
+    county: "Lancashire",
+    town: "Leyland",
+    venue: "British Commercial Vehicle Museum, King Street, Leyland, Lancashire, PR25 2LE",
+    start: "2027-09-26",
+    end: "2027-09-26",
+    img: 2272281,
+    organiser: "British Commercial Vehicle Museum",
+    desc:
+      "The British Commercial Vehicle Museum's annual Autumn Transport Show returns on Sunday 26 September 2027, bringing classic trucks, buses, vans and cars to Leyland, including some surprises from overseas. Vehicle entries are free. While you're there, try the museum's lorry driving simulator or watch a film in its cinema, and see the collection of Leyland, Albion, AEC, Maudslay, Thornycroft and Scammell vehicles. Show times and visitor prices aren't published yet, so check the museum's website before you travel. The museum is 3 minutes from M6 junction 28.",
+    tiers: [],
+    bookingUrl: "https://www.britishcommercialvehiclemuseum.com/upcoming-events/autumn-transport-show-2/",
+  },
 ];
